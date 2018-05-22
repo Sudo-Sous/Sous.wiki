@@ -4,13 +4,15 @@ the executive chef and the rest of the kitchen. In order words, Sous
 implements the overall principles of Chef while managing the details.
 
 ### Chef vs Sous
-[Chef](http://www.dangermouse.net/esoteric/chef.html) is an esoteric programming language developed by David Morgan-Mar.
+Chef is an esoteric programming language developed by David Morgan-Mar.
 The goal of the language was to produce programs that not only look like
 cooking recipes, but also are cooking recipes. While it is possible to
 write simple programs in Chef, the language lacks a number of features
 taken for granted in today's languages. As such, Sous was created to 
 allow for more complex programs while still holding true to Chef's
 principles.
+
+[Chef](http://www.dangermouse.net/esoteric/chef.html)
 
 ## Design Principles
 1. Recipes should be edible and servings sizes proper. 
