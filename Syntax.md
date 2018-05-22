@@ -23,8 +23,8 @@ honey butter.
 3. All lines between the `recipe title` and first `<Function Name> Prep.` are considered comments.
 
 ### Inline Comments
-1. Inline comments are initialized with `As an aside, `
-2. Inline comments cannot be present in the ingredient list
+1. Inline comments are initialized with "As an aside,".
+2. Inline comments cannot be present in the ingredient list.
 
 ### Example
 ```
