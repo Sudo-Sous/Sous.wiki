@@ -1,1 +1,1 @@
-<TODO>
+In Sous, as with Chef, variables must be defined within the "Ingredients" section.
