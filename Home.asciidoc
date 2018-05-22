@@ -12,7 +12,7 @@ taken for granted in today's languages. As such, Sous was created to
 allow for more complex programs while still holding true to Chef's
 principles.
 
-Link to the official Chef website: http://www.dangermouse.net/esoteric/chef.html
+Chef Homepage: http://www.dangermouse.net/esoteric/chef.html
 
 ## Design Principles
 1. Recipes should be edible and servings sizes proper. 
