@@ -6,6 +6,8 @@ Loops indicated by the use of a verb followed by an ingredient. Acceptable verbs
 - Cream
 - Grate
 
+*The verb used doesn't matter. They are simply for the purpose of immersion. Please note though that they are still considered keywords.*
+
 ## For-loops
 
 #### Basic for-loop
