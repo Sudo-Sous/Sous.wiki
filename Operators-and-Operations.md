@@ -1,25 +1,29 @@
 Please note that operations must occur between variables of the same type.
 
 ## Addition
-
+*keyword: Add*
 ```
 Add <ingredient> to [nth] mixing bowl
 ```
 
 ## Subtraction
-
+*keyword: Remove*
 ```
 Remove <ingredient> from [nth] mixing bowl.
 ```
 
 ## Multiplication
-
+*keyword: Combine*
 ```
 Combine <ingredient> into [nth] mixing bowl.
 ```
 
 ## Division
-
+*keyword: Divide*
 ```
 Divide <ingredient> into [nth] mixing bowl.
+```
+
+## Printing
+*keyword: Taste*
 ```
