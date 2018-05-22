@@ -18,6 +18,10 @@ Combine <ingredient> into [nth] mixing bowl.
 
 ## Division
 
+```
+Divide <ingredient> into [nth] mixing bowl.
+```
+
 ## Modulus
 
 ## Exponentiation
