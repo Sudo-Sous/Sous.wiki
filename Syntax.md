@@ -18,5 +18,24 @@ Honey Butter.
 
 ## Comments
 1. Non-inline comments do not end with a period.
-2. All lines present before the `recipe title` are considered comments
-3. All lines between the `recipe title` and first `Prep.` are considered comments
+2. All lines present before the `recipe title` are considered comments.
+3. All lines between the `recipe title` and first `<Function Name> Prep.` are considered comments.
+
+### Inline Comments
+1. Inline comments are initialized with `As an aside, `
+
+### Example
+```
+Honey Butter Prep.
+
+Ingredients.
+2 tablespoon butter
+2 tablespoon honey
+1 teaspoon vanilla
+
+Taste butter. As an aside, don't eat too much
+```
+
+```
+Output: 2
+```
