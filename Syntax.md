@@ -28,7 +28,7 @@ honey butter.
 
 ### Example
 ```
-This here is the first comment
+This is the first comment
 
 honey butter.
 
