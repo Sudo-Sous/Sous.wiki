@@ -41,7 +41,7 @@ Ingredients.
 2 tablespoon honey
 1 teaspoon vanilla
 
-Taste butter. As an aside, this is also a comment.
+Taste the butter. As an aside, this is also a comment.
 ```
 
 ```
