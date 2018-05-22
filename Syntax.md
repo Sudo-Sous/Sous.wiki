@@ -2,18 +2,19 @@ Sous is built upon the base Chef syntax with some changes and additions.
 
 ## Recipe Title
 1. Recipes titles must be present before all non-comment operations.
-2. Titles must also describe the recipe and should be short. 
-3. It is best practice to include a direct reference to the operations of the program
+2. Titles must also describe the recipe and should be short.
+3. Title must be lower case.
+4. It is best practice to include a direct reference to the operations of the program
        - However, it is not  a necessity.
 
 ```
-Recipe Title.
+recipe title.
 ```
 
 #### Example
 
 ```
-Honey Butter.
+honey butter.
 ```
 
 ## Comments
