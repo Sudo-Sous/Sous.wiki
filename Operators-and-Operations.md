@@ -42,3 +42,8 @@ Taste [xth] scoop(s) of the [nth] mixing bowl
 ```
 Taste the <ingredient A> with the <ingredient B>.
 ```
+
+The above is the same as the following in python
+```python
+print(ingredient_A + ingredient_b)
+```
