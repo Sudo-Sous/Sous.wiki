@@ -1,4 +1,4 @@
-> In Sous, functions are called Preps.
+In Sous, functions are called Preps.
 
 ### Prep (Function Definition)
 > Indicates a function definition when followed by a period.
