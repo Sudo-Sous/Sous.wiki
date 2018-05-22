@@ -26,8 +26,14 @@ Divide <ingredient> into [nth] mixing bowl.
 
 ## Printing
 *keyword: Taste*
+- This will print out the value stored within the ingredient.
+
+### Printing one ingredient
 ```
 Taste the <ingredient>.
 ```
 
-This will print out the value stored within the ingredient.
+### Printing a value within a mixing bowl
+```
+Taste [xth] scoop(s) of the [nth] mixing bowl
+```
