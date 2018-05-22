@@ -1,3 +1,5 @@
+Please note that operations must occur between variables of the same type.
+
 ## Addition
 
 ```
@@ -21,7 +23,3 @@ Combine <ingredient> into [nth] mixing bowl.
 ```
 Divide <ingredient> into [nth] mixing bowl.
 ```
-
-## Modulus
-
-## Exponentiation
