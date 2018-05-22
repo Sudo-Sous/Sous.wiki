@@ -30,7 +30,7 @@ honey butter.
 ```
 This here is the first comment
 
-Honey Butter.
+honey butter.
 
 This is the second comment
 
