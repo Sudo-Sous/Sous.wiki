@@ -27,7 +27,11 @@ honey butter.
 
 ### Example
 ```
+This here is the first comment
+
 Honey Butter.
+
+This is the second comment
 
 Honey Butter Prep.
 
@@ -36,7 +40,7 @@ Ingredients.
 2 tablespoon honey
 1 teaspoon vanilla
 
-Taste butter. As an aside, don't eat too much
+Taste butter. As an aside, this is also a comment.
 ```
 
 ```
