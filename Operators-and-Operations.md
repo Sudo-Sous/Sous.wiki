@@ -37,3 +37,8 @@ Taste the <ingredient>.
 ```
 Taste [xth] scoop(s) of the [nth] mixing bowl
 ```
+
+### Printing with concatentation
+```
+Taste the <ingredient> with the <ingredient>.
+```
