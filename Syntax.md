@@ -26,6 +26,8 @@ Honey Butter.
 
 ### Example
 ```
+Honey Butter.
+
 Honey Butter Prep.
 
 Ingredients.
