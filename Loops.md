@@ -24,7 +24,7 @@ For loops iterate over the contents of the [nth] bowl.
 
 As seen in a python implementation:
 ```python
-for x in ingredient:
+for ingredient in bowl[n]:
     instruction A
     instruction B
     ...
