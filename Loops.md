@@ -38,7 +38,7 @@ While-loops decrement the value stored within the ingredient.
 <Verb> the <ingredient> until done.
 ```
 
-#### For-loop with internal commands
+#### While-loop with internal commands
 ```
 <Verb> the <ingredient> until done. During, <instruction A> and <instruction B> and ....
 ```
