@@ -58,5 +58,6 @@ Taste 1 scoop of the 1st mixing bowl.
 ```
 
 ```
-Output: 5
+$: sous honey_butter.ss 
+5
 ```
