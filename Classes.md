@@ -40,7 +40,7 @@ Soft Butter Prep.
 Ingredients.
 2 tablespoon butter
 
-Refrigerate butter
+Add butter to 1st mixing bowl.
 ```
 
 ```
@@ -52,5 +52,9 @@ Ingredients.
 2 tablespoon honey
 1 teaspoon vanilla
 
-Fetch the soft butter from the counter. 
+Fetch the soft butter from the counter. Prep Soft Butter. Add honey to 1st mixing bowl. Add vanilla to 1st mixing bowl. Taste 1 scoop of the 1st mixing bowl.
+```
+
+```
+Output: 5
 ```
