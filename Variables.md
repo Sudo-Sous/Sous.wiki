@@ -25,7 +25,7 @@ cups[s] | teaspoons[s] | tablespoon[s]  ;   examples of either-or measures (stor
 ```
 
 As seen in a Python implementation
-```
+```python
 salt = 1
 flour = 100
 ```
@@ -41,7 +41,7 @@ onion
 ```
 
 As seen in a Python implementation
-```
+```python
 food_coloring = "blue"
 tea = "green green"
 eggs = "largelargelarge"
