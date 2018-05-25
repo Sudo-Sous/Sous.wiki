@@ -28,3 +28,29 @@ Recipes can be imported using the `Fetch` keyword.
 
 #### Importing from one directory up
 `Fetch the <recipe> from the pantry.`
+
+## Full Example
+```
+soft butter.
+
+Leave out for about an hour to soften
+
+Soft Butter Prep.
+
+Ingredients.
+2 tablespoon butter
+
+Refrigerate butter
+```
+
+```
+honey butter.
+
+Honey Butter Prep.
+
+Ingredients.
+2 tablespoon honey
+1 teaspoon vanilla
+
+Fetch the soft butter from the counter. 
+```
