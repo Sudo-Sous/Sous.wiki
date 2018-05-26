@@ -9,9 +9,9 @@ In Sous, as with Chef, variables must be defined within the "Ingredients" sectio
 
 ##### Acceptable measures
 ```
-g       |     kg       | pinch[es]      ;   dry measures (store numbers)
-ml      |     l        | dash[es]       ;   liquid measures (store Strings)
-cup[s]  | teaspoon[s]  | tablespoon[s]  ;   examples of either-or measures
+g             |     kg     |   pinch[es]      ;   dry measures (store numbers)
+ml            |     l      |   dash[es]       ;   liquid measures (store Strings)
+tablespoon[s] |   cup[s]   |   teaspoon[s]    ;   examples of either-or measures
 ```
 - All ingredients without a measure type will automatically default to a String.
 - For the last row, use of `heaping` or `level` indicates a dry ingredient.
