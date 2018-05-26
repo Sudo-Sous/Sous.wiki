@@ -30,6 +30,8 @@ As seen in a Python implementation
 ```python
 salt = 1
 flour = 100
+sugar = 1
+corn_starch = 2
 ```
 
 #### Example (Liquid Ingredient)
