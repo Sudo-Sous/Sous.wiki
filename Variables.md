@@ -11,10 +11,10 @@ In Sous, as with Chef, variables must be defined within the "Ingredients" sectio
 ```
 g       |     kg       | pinch[es]      ;   dry measures (store numbers)
 ml      |     l        | dash[es]       ;   liquid measures (store Strings)
-cups[s] | teaspoons[s] | tablespoon[s]  ;   examples of either-or measures
+cup[s] | teaspoon[s] | tablespoon[s]  ;   examples of either-or measures
 ```
 - All ingredients without a measure type will automatically default to a String.
-- For the last row, use of `heaped` or `level` indicates a dry ingredient.
+- For the last row, use of `heaping` or `level` indicates a dry ingredient.
 
 
 #### Example (Dry Ingredient)
@@ -22,6 +22,8 @@ cups[s] | teaspoons[s] | tablespoon[s]  ;   examples of either-or measures
 ```
 1 pinch salt
 100 g flour
+1 heaping cup sugar
+2 level teaspoons corn starch
 ```
 
 As seen in a Python implementation
