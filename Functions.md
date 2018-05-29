@@ -35,5 +35,5 @@ calls, and other operations.
 
 #### Instruction Formatting
 - Each instruction must end with a period.
-- Instructions cannot be cut in half with a new line.
+- Instructions cannot be cut in half (or by any other measure) with a new line.
 - Each word matters in an instruction. Therefore, no excess spacing.
