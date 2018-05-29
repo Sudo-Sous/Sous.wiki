@@ -3,7 +3,7 @@ Please note that operations must occur between variables of the same type.
 ## Addition
 *keyword: Add*
 ```
-Add <ingredient> to the [nth] mixing bowl
+Add <ingredient> to the [nth] mixing bowl.
 ```
 
 ## Subtraction
