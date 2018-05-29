@@ -26,7 +26,7 @@ Recipes can be imported using the `Fetch` keyword.
 #### Importing from one directory up.
 `Fetch the <recipe> from the counter.`
 
-#### Importing from the pantry directory.
+#### Importing from the pantry.
 `Fetch the <recipe> from the pantry.`
 
 ## Full Example
