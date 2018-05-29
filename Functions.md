@@ -28,3 +28,12 @@ Prep <Name Of Function>.
 ```
 Prep Egg Drop Soup.
 ```
+
+### Instructions
+Prep instructions the bread and butter of the program. They are comprised of operators, imports, prep
+calls, and other operations. 
+
+#### Instruction Formatting
+- Each instruction must end with a period.
+- Instructions cannot be cut in half with a new line.
+- Each word matters in an instruction. Therefore, no excess spacing.
