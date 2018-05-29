@@ -20,13 +20,13 @@ All classes are defined via the recipe title.
 ## Importing Classes
 Recipes can be imported using the `Fetch` keyword.
 
-#### Importing from the path
+#### Importing from the same directory.
 `Fetch the <recipe>.`
 
-#### Importing from the same directory
+#### Importing from one directory up.
 `Fetch the <recipe> from the counter.`
 
-#### Importing from one directory up
+#### Importing from the pantry directory.
 `Fetch the <recipe> from the pantry.`
 
 ## Full Example
