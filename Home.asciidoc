@@ -18,8 +18,9 @@ Chef Homepage: http://www.dangermouse.net/esoteric/chef.html
 1. Recipes should be edible and servings sizes proper. 
     - No need to waste food.
     
-2. Ingredients must be real.
-    - And edible.
+2. Ingredients must be:
+   - Real
+   - Edible
 
 3. Like Chef, measurements are metric.
     - Plus cups, tablespooons, and teaspoons.
