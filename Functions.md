@@ -11,7 +11,7 @@ Indicates a function definition when followed by a period.
 ```
 egg drop soup.
 
-Soup Prep.
+Egg Drop Soup Prep.
 <instructions>
 
 Egg Prep.
