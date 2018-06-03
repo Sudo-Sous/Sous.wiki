@@ -24,6 +24,13 @@ Combine <ingredient> into the [nth] mixing bowl.
 Divide <ingredient> into the [nth] mixing bowl.
 ```
 
+## Put
+```
+*keyword: Put*
+Put <ingredient> into the [nth] mixing bowl.
+```
+- This will place the ingredient on top of the [nth] mixing bowl stack.
+
 ## Printing
 *keyword: Taste*
 - This will print out the value stored within the ingredient.
