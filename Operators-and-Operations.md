@@ -32,7 +32,7 @@ Put <ingredient> into the [nth] mixing bowl.
 - This will place the ingredient on top of the [nth] mixing bowl stack.
 
 ## Pop
-*keyword: Decant*
+*keyword: Skim*
 ```
 Skim the [nth] mixing bowl.
 ```
