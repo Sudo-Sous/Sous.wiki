@@ -24,7 +24,7 @@ Combine <ingredient> into the [nth] mixing bowl.
 Divide <ingredient> into the [nth] mixing bowl.
 ```
 
-## Appending
+## Push
 *keyword: Put*
 ```
 Put <ingredient> into the [nth] mixing bowl.
