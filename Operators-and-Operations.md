@@ -65,7 +65,7 @@ Taste the <ingredient>.
 
 ### Printing a value within a mixing bowl
 ```
-Taste [xth] scoop(s) of the [nth] mixing bowl
+Taste [x] scoop(s) of the [nth] mixing bowl
 ```
 
 ### Printing with concatentation
