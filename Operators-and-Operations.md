@@ -31,6 +31,24 @@ Put <ingredient> into the [nth] mixing bowl.
 ```
 - This will place the ingredient on top of the [nth] mixing bowl stack.
 
+## Pop
+*keyword: Decant*
+```
+Skim the [nth] mixing bowl.
+```
+- Pops the ingredient on top of the [nth] mixing bowl stack.
+- Stores the value of the ingredient in a variable dubbed `skimmings`
+
+## Assignment
+```
+Fold the skimmings into the [nth] mixing bowl.
+```
+- Replaces the value of the ingredient on top of the [nth] mixing bowl stack with the value of `skimmings`
+
+## Rotate Left
+
+## Rotate Right
+
 ## Printing
 *keyword: Taste*
 - This will print out the value stored within the ingredient.
