@@ -1,0 +1,1 @@
+The pantry contains python libraries that have been wrapped in order to make them "kitchen friendly." Simply fetch and prep desired libraries from the pantry as would be done with normal recipes.
