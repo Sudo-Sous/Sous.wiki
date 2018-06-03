@@ -1,4 +1,5 @@
 # Sous
+
 Sous operates along side Chef and Python much the same a sous-chef would
 the executive chef and the rest of the kitchen. In order words, Sous 
 implements the overall principles of Chef while managing the details.
