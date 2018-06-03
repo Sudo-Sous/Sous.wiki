@@ -5,8 +5,9 @@ All classes are defined via the recipe title.
 
 1. Recipes titles must be present before all non-comment operations.
 2. Titles must also describe the recipe and should be short.
-3. Title must be lower case.
-4. It is best practice to include a direct reference to the operations of the program
+3. Titles must be lower case.
+4. Titles must match the file name.
+5. It is best practice to include a direct reference to the operations of the program
        - However, it is not  a necessity.
 
 #### Syntax
