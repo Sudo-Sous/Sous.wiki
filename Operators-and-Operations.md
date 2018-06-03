@@ -45,10 +45,6 @@ Fold the skimmings into the [nth] mixing bowl.
 ```
 - Replaces the value of the ingredient on top of the [nth] mixing bowl stack with the value of `skimmings`
 
-## Rotate Left
-
-## Rotate Right
-
 ## Printing
 *keyword: Taste*
 - This will print out the value stored within the ingredient.
