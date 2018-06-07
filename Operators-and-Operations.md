@@ -42,7 +42,7 @@ Skim the [nth] mixing bowl.
 ## Assignment
 *keyword: Fold*
 ```
-Fold the skimmings into the [nth] mixing bowl.
+Fold the skimings into the [nth] mixing bowl.
 ```
 - Replaces the value of the ingredient on top of the [nth] mixing bowl stack with the value of `skimings`
 
