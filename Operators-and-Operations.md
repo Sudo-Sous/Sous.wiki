@@ -37,14 +37,14 @@ Put <ingredient> into the [nth] mixing bowl.
 Skim the [nth] mixing bowl.
 ```
 - Pops the ingredient on top of the [nth] mixing bowl stack.
-- Stores the value of the ingredient in a variable dubbed `skimmings`
+- Stores the value of the ingredient in a variable dubbed `skimings`
 
 ## Assignment
 *keyword: Fold*
 ```
 Fold the skimmings into the [nth] mixing bowl.
 ```
-- Replaces the value of the ingredient on top of the [nth] mixing bowl stack with the value of `skimmings`
+- Replaces the value of the ingredient on top of the [nth] mixing bowl stack with the value of `skimings`
 
 ## Rotate Stack
 *keyword: Stir*
