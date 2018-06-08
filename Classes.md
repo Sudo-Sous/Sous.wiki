@@ -40,8 +40,6 @@ Soft Butter Prep.
 
 Ingredients.
 2 tablespoon butter
-
-Add butter to 1st mixing bowl.
 ```
 
 ```
